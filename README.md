@@ -4,7 +4,7 @@ A modern and responsive task management application built using React.js. This p
 
 ## 🌐 Live Demo
 
-👉 https://your-netlify-link.netlify.app
+👉 https://yaminismarttodo.netlify.app/
 
 ## ✨ Features
 
